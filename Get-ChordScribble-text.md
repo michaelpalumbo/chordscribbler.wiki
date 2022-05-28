@@ -13,6 +13,12 @@ query Query($username: String!, $scribbleBox: Int!, $chordName: String!) {
 ```
 
 ### Variable
+There are three scribble boxes: Chord1, Chord2, and ChordPair. So, to access each one:
+
+- Chord1 set ```"ScribbleBox": 1```
+- Chord2 set ```"ScribbleBox": 2```
+- ChordPair set ```"ScribbleBox": 3```
+
 ```javascript
 {
   "username": "abdi123",
