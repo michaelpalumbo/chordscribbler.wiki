@@ -18,3 +18,19 @@ Variables:
   "password": "nope123"
 }
 ```
+
+Note that user signs in with email, not username. 
+
+Returns:
+
+```javascript
+{
+  "data": {
+    "login": {
+      "_id": "5ed69238f929eb438c6224be",
+      "username": "tester2",
+      "email": "test2@test.com"
+    }
+  }
+}
+```
