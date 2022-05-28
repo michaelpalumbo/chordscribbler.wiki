@@ -7,4 +7,27 @@ mutation addUser($username: String!, $password: String!, $email: String!) {
   }
 }
 ```
-Variables: username, password, email
+
+Variables: 
+
+```javascript
+{
+  "username": "tester2",
+  "password": "test12345",
+  "email": "test2@test.com"
+}
+```
+
+Sample Response:
+
+```javascript
+{
+  "data": {
+    "addUser": {
+      "_id": "62917890574cabd2b48a94b3",
+      "username": "tester2",
+      "email": "[test2@test.com](mailto:test2@test.com)"
+    }
+  }
+}
+```
