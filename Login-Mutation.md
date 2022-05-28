@@ -37,7 +37,7 @@ Returns:
 }
 ```
 *NOTE*: The returned token needs to be set as an HTTPS header when running subsequent queries:
-```
+```javascript
 {
 "Authorization": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhIjp7InVzZXJuYW1lIjoidGVzdGVyMiIsImVtYWlsIjoidGVzdDJAdGVzdC5jb20iLCJfaWQiOiI1ZWQ2OTIzOGY5MjllYjQzOGM2MjI0YmUifSwiaWF0IjoxNTkxMTI2NjAxLCJleHAiOjE1OTExMzM4MDF9.6KtXEF3-PJrSUQGhWOSWpuLC-_cTF56Ar2Fn3SP0ZZM"
 }
