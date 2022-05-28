@@ -3,9 +3,10 @@ Mutation:
 ```javascript
 mutation login($email: String!, $password: String!) {
   login(email: $email, password: $password) {
-    _id
-    username
-    email
+    token
+    user {
+      _id
+    }
   }
 }
 ```
@@ -27,9 +28,10 @@ Returns:
 {
   "data": {
     "login": {
-      "_id": "5ed69238f929eb438c6224be",
-      "username": "tester2",
-      "email": "test2@test.com"
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhIjp7InVzZXJuYW1lIjoidGVzdGVyMiIsImVtYWlsIjoidGVzdDJAdGVzdC5jb20iLCJfaWQiOiI1ZWQ2OTIzOGY5MjllYjQzOGM2MjI0YmUifSwiaWF0IjoxNTkxMTI2NjAxLCJleHAiOjE1OTExMzM4MDF9.6KtXEF3-PJrSUQGhWOSWpuLC-_cTF56Ar2Fn3SP0ZZM",
+      "user": {
+        "_id": "5ed69238f929eb438c6224be"
+      }
     }
   }
 }
