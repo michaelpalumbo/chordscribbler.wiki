@@ -14,7 +14,7 @@ mutation ChordScribble($username: String!, $scribbleText: String!, $scribbleBox:
 
 ```
 ### Variable
-There are three scribble boxes: Chord1, Chord2. So, to access each one:
+There are 2 scribble boxes: Chord1, Chord2. So, to access each one:
 
 - Chord1 set ```"ScribbleBox": 1```
 - Chord2 set ```"ScribbleBox": 2```
