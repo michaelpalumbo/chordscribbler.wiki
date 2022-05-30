@@ -23,6 +23,11 @@ query GetChordPairHighlighting($username: String!) {
         "username": "abdi123",
         "chord1": "C major",
         "chord2": "Am7"
+      },
+      {
+        "username": "abdi123",
+        "chord1": "G major",
+        "chord2": "Bb"
       }
     ]
   }
