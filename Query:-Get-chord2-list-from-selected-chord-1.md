@@ -10,7 +10,7 @@ Query Variable:
 
 ```
 {
-  "chord": "C major"
+  "chord": "C"
 }
 ```
 
