@@ -2,13 +2,10 @@
 
 ### Mutation
 ```javascript
-mutation UpdateHistory($username: String!, $scribbleText: String!, $scribbleBox: Int!, $chordName: String!) {
-  updateHistory(username: $username, scribbleText: $scribbleText, scribbleBox: $scribbleBox, chordName: $chordName) {
+mutation Mutation($username: String!, $historyItem: String!) {
+  updateHistory(username: $username, historyItem: $historyItem) {
     username
-    scribbleText
-    scribbleBox
-    chordName
-    timeStamp
+    historyItem
   }
 }
 ```
@@ -17,9 +14,7 @@ mutation UpdateHistory($username: String!, $scribbleText: String!, $scribbleBox:
 ```javascript
 {
   "username": "michael3",
-  "scribbleText": "i broke a string",
-  "scribbleBox": 1,
-  "chordName": "C major"
+  "historyItem": "i play bassslly\n"
 }
 ```
 
@@ -29,10 +24,7 @@ mutation UpdateHistory($username: String!, $scribbleText: String!, $scribbleBox:
   "data": {
     "updateHistory": {
       "username": "michael3",
-      "scribbleText": "i broke a string",
-      "scribbleBox": 1,
-      "chordName": "C major",
-      "timeStamp": "1653791790062"
+      "historyItem": "i play bassslly\n"
     }
   }
 }
